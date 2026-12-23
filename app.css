@@ -772,3 +772,13 @@ td .uname+.muted.small{display:block;padding-left:26px}
 @container main (max-width:860px){.health li button{grid-template-columns:auto 1fr}.hl-t{grid-column:1/-1;grid-row:2}}
 
 .adm-note{background:#eef1f5;border:1px solid #d5dce6;border-radius:10px;padding:10px 14px;margin:0 0 10px;font-size:13.5px;color:var(--ink2)}
+
+.range-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:16px;font-size:14px}
+.range-bar label{display:flex;align-items:center;gap:8px;font-weight:600}
+.range-bar input{width:auto}
+.cols{justify-content:flex-start}.cols .col{max-width:110px}
+@media(max-width:760px){.page-h>.row{width:100%;flex-wrap:wrap}.page-h>.row .seg{flex:1 0 100%;flex-wrap:wrap}.page-h>.row .seg button{white-space:nowrap}.page-h>.row select{flex:1 1 40%;min-width:0;max-width:none}}
+
+.range-bar.thin{background:none;border:0;padding:0 2px;font-size:13px}
+.range-bar select{width:auto}
+@media(max-width:760px){.range-bar .seg{flex-wrap:wrap}}
