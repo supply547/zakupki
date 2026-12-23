@@ -770,3 +770,5 @@ td .uname+.muted.small{display:block;padding-left:26px}
 .hl-t{display:flex;flex-direction:column}.hl-x{color:var(--red-t);font-size:13px;overflow-wrap:anywhere}
 .hl-f{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:0 14px;min-height:42px;font-size:13.5px}.hl-f b{font-family:Oswald,sans-serif;font-size:20px;font-weight:600}.hl-f.problem b{color:var(--red)}.hl-f.ok b{color:var(--ok-t)}.hl-f.on{border:2px solid var(--graph);padding:0 13px}
 @container main (max-width:860px){.health li button{grid-template-columns:auto 1fr}.hl-t{grid-column:1/-1;grid-row:2}}
+
+.adm-note{background:#eef1f5;border:1px solid #d5dce6;border-radius:10px;padding:10px 14px;margin:0 0 10px;font-size:13.5px;color:var(--ink2)}
